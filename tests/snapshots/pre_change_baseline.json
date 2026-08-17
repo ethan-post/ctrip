@@ -1,0 +1,107 @@
+{
+    "QN5W9K1F": {
+        "status": "unresolved",
+        "assertions": null,
+        "change_net": null,
+        "refund_form": null,
+        "refund_total": null
+    },
+    "TC2B6V4L": {
+        "status": "ok",
+        "assertions": {
+            "A3_REFUND_WITHIN_PAID": true,
+            "A5_NO_CASH_FOR_POINTS": true,
+            "A1_REDERIVATION_MATCHES": true,
+            "A2_PAID_TOTAL_RECONCILES": true,
+            "A6_POLICY_VERSION_RECORDED": true,
+            "A4_NO_NEGATIVE_DISBURSEMENT": true
+        },
+        "change_net": "150.00",
+        "refund_form": "travel_credit",
+        "refund_total": "5360.00"
+    },
+    "TC3F8L2W": {
+        "status": "ok",
+        "assertions": {
+            "A3_REFUND_WITHIN_PAID": true,
+            "A5_NO_CASH_FOR_POINTS": true,
+            "A1_REDERIVATION_MATCHES": true,
+            "A2_PAID_TOTAL_RECONCILES": true,
+            "A6_POLICY_VERSION_RECORDED": true,
+            "A4_NO_NEGATIVE_DISBURSEMENT": true
+        },
+        "change_net": "0.00",
+        "refund_form": "cash_to_original_method",
+        "refund_total": "5785.00"
+    },
+    "TC4M1Q8X": {
+        "status": "ok",
+        "assertions": {
+            "A3_REFUND_WITHIN_PAID": true,
+            "A5_NO_CASH_FOR_POINTS": true,
+            "A1_REDERIVATION_MATCHES": true,
+            "A2_PAID_TOTAL_RECONCILES": true,
+            "A6_POLICY_VERSION_RECORDED": true,
+            "A4_NO_NEGATIVE_DISBURSEMENT": true
+        },
+        "change_net": null,
+        "refund_form": "cash_to_original_method",
+        "refund_total": "820.00"
+    },
+    "TC5J1P6H": {
+        "status": "ok",
+        "assertions": {
+            "A3_REFUND_WITHIN_PAID": true,
+            "A5_NO_CASH_FOR_POINTS": true,
+            "A1_REDERIVATION_MATCHES": true,
+            "A2_PAID_TOTAL_RECONCILES": true,
+            "A6_POLICY_VERSION_RECORDED": true,
+            "A4_NO_NEGATIVE_DISBURSEMENT": true
+        },
+        "change_net": "506.00",
+        "refund_form": "cash_to_original_method",
+        "refund_total": "1952.00"
+    },
+    "TC7K2P9M": {
+        "status": "ok",
+        "assertions": {
+            "A3_REFUND_WITHIN_PAID": true,
+            "A5_NO_CASH_FOR_POINTS": true,
+            "A1_REDERIVATION_MATCHES": true,
+            "A2_PAID_TOTAL_RECONCILES": true,
+            "A6_POLICY_VERSION_RECORDED": true,
+            "A4_NO_NEGATIVE_DISBURSEMENT": true
+        },
+        "change_net": "600.00",
+        "refund_form": "cash_to_original_method",
+        "refund_total": "1040.00"
+    },
+    "TC8H2N7D": {
+        "status": "ok",
+        "assertions": {
+            "A3_REFUND_WITHIN_PAID": true,
+            "A5_NO_CASH_FOR_POINTS": true,
+            "A1_REDERIVATION_MATCHES": true,
+            "A2_PAID_TOTAL_RECONCILES": false,
+            "A6_POLICY_VERSION_RECORDED": true,
+            "A4_NO_NEGATIVE_DISBURSEMENT": true
+        },
+        "change_net": "400.00",
+        "refund_form": "cash_to_original_method",
+        "refund_total": "1420.00"
+    },
+    "TC9R3T5B": {
+        "status": "ok",
+        "assertions": {
+            "A3_REFUND_WITHIN_PAID": true,
+            "A5_NO_CASH_FOR_POINTS": true,
+            "A1_REDERIVATION_MATCHES": true,
+            "A2_PAID_TOTAL_RECONCILES": true,
+            "A6_POLICY_VERSION_RECORDED": true,
+            "A4_NO_NEGATIVE_DISBURSEMENT": true
+        },
+        "change_net": "0.00",
+        "refund_form": "cash_to_original_method",
+        "refund_total": "2090.00"
+    }
+}

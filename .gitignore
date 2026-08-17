@@ -1,0 +1,13 @@
+# Secrets. The Supabase URL and key come from the environment, never the repo.
+.env
+.env.local
+
+# Local Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local stack state (Postgres data dir, PostgREST config and logs)
+.stack/
+*.log

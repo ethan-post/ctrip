@@ -1,0 +1,68 @@
+{
+  "TC2B6V4L": {
+    "available": false,
+    "reason": "No availability on the requested date."
+  },
+  "TC3F8L2W": {
+    "available": true,
+    "currency": "CNY",
+    "line_items": [
+      {
+        "amount": 5470.0,
+        "label": "Replacement fare",
+        "source": "inventory_api"
+      },
+      {
+        "amount": 4900.0,
+        "label": "Original base fare"
+      },
+      {
+        "amount": 570.0,
+        "label": "Fare difference",
+        "treatment": "collect_from_customer"
+      },
+      {
+        "amount": 0,
+        "label": "Change penalty",
+        "rule": "none"
+      }
+    ],
+    "net_payable_by_customer": 570.0,
+    "new_travel_date": "2026-09-09"
+  },
+  "TC5J1P6H": {
+    "available": false,
+    "reason": "No availability on the requested date."
+  },
+  "TC7K2P9M": {
+    "available": true,
+    "currency": "CNY",
+    "line_items": [
+      {
+        "amount": 2970.0,
+        "label": "Replacement fare",
+        "source": "inventory_api"
+      },
+      {
+        "amount": 2400.0,
+        "label": "Original base fare"
+      },
+      {
+        "amount": 570.0,
+        "label": "Fare difference",
+        "treatment": "collect_from_customer"
+      },
+      {
+        "amount": 600.0,
+        "label": "Change penalty",
+        "rule": "greater_of_flat_or_pct"
+      }
+    ],
+    "net_payable_by_customer": 1170.0,
+    "new_travel_date": "2026-09-09"
+  },
+  "TC9R3T5B": {
+    "available": false,
+    "reason": "No availability on the requested date."
+  }
+}
